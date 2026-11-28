@@ -1,0 +1,17 @@
+{
+  "name": "gaming-pdf-report-mailer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "node --experimental-strip-types scripts/send-report.ts",
+    "test": "node --experimental-strip-types test/report-mailer.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.3"
+  }
+}
